@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Johan Tovar. Cybersecurity, Computer Science at SNHU, content creator." />
+  <img src="./assets/header.svg" width="100%" alt="Johan Tovar. Software engineering, applied machine learning and simulation." />
 </p>
 
 <p align="center">
@@ -9,64 +9,54 @@
 </p>
 
 <p align="center">
-  <b>Computer Science student building a career in cybersecurity.</b><br />
-  Training with CS50x and TryHackMe, working toward CompTIA Security+, and shipping real software along the way.
+  <b>Computer Science student at Southern New Hampshire University</b><br />
+  Open to software engineering internships and entry-level roles.
 </p>
 
-<br />
+<img src="./assets/sections/about.svg" width="100%" alt="01. ABOUT" />
 
-<img src="./assets/sections/about.svg" width="100%" alt="01. About" />
+I’m Johan. I build full-stack web apps for small businesses through **RuutDev**. I also work in transportation operations in Central Florida, where I went from driving buses to dispatching them and supervising shifts.
 
-I'm a Computer Science student at Southern New Hampshire University, and cybersecurity is the career I'm building. I'm doing it in order: computer science fundamentals through Harvard's CS50x, hands-on labs on TryHackMe, and CompTIA Security+ as my first certification.
+That work got me interested in simulation. If two routes need a bus and only one is available, where should it go? I want to test different answers and measure how long people wait at each stop.
 
-Before security, I built and shipped full-stack web apps for real small businesses, with admin logins, payments and databases. That work showed me how the systems I want to protect are actually built.
+My long-term goal is to work at **Walt Disney Imagineering**, building software for interactive experiences. I’m studying algorithms through Harvard’s CS50x and exploring how machine learning could help systems respond to guests.
 
-I also work as a Manager on Duty in large-scale transportation operations, where I lead teams and make decisions under pressure. And as the founder of RuutDev, I create bilingual tech content.
-
-<p>
-  <img src="./assets/icons/focus.svg" width="22" align="top" alt="" />&nbsp;&nbsp;<b>Focus:</b> Cybersecurity<br />
-  <img src="./assets/icons/education.svg" width="22" align="top" alt="" />&nbsp;&nbsp;<b>Education:</b> B.S. Computer Science, SNHU (expected 2027)<br />
-  <img src="./assets/icons/role.svg" width="22" align="top" alt="" />&nbsp;&nbsp;<b>Looking for:</b> my first role in cybersecurity<br />
-  <img src="./assets/icons/location.svg" width="22" align="top" alt="" />&nbsp;&nbsp;<b>Location:</b> Kissimmee, Florida. Open to remote<br />
-  <img src="./assets/icons/languages.svg" width="22" align="top" alt="" />&nbsp;&nbsp;<b>Languages:</b> Spanish (native), English (professional)
-</p>
-
-<br />
-
-<img src="./assets/sections/focus.svg" width="100%" alt="02. Current focus" />
-
-<img src="./assets/focus.svg" width="100%" alt="Training path. Intro to Cybersecurity (Codecademy): completed October 2026. CS50x (Harvard): in progress. TryHackMe hands-on labs: active. CompTIA Security+: target before April 2027. B.S. Computer Science (SNHU): expected 2027." />
-
-<br />
-
-<img src="./assets/sections/toolkit.svg" width="100%" alt="03. Toolkit" />
-
-<img src="./assets/toolkit.svg" width="100%" alt="Security practice: Linux, Networking, TryHackMe. Build: Python, C, Java, JavaScript, TypeScript, React, Next.js, Node.js, PostgreSQL, Supabase, Git." />
-
-<br />
-
-<img src="./assets/sections/projects.svg" width="100%" alt="04. Projects" />
+<img src="./assets/sections/projects.svg" width="100%" alt="02. SELECTED WORK" />
 
 <p align="center">
-  <a href="https://github.com/Jtovar27/amourafloralsfl"><img src="./assets/projects/amoura-florals.svg" width="49%" alt="Amoura Florals. E-commerce for an Orlando florist with Stripe checkout. Security: signed Stripe webhooks, server-side admin role checks." /></a>
-  <a href="https://github.com/Jtovar27/demo-mayte"><img src="./assets/projects/taxes-insurance.svg" width="49%" alt="Taxes and Insurance Group. Bilingual site with admin CMS and AI chat assistant. Security: JWT sessions in httpOnly cookies, scrypt password hashing." /></a>
-  <a href="https://github.com/Jtovar27/demo-me_latino_producciones"><img src="./assets/projects/me-producciones.svg" width="49%" alt="ME Producciones. Bilingual events site with admin CMS. Security: httpOnly session cookies, open-redirect protection, automated tests." /></a>
-  <a href="https://github.com/Jtovar27/lumii-learning"><img src="./assets/projects/lumii-learning.svg" width="49%" alt="Lumii Learning. Bilingual marketing site. Security: schema-validated inquiry form." /></a>
+  <a href="https://github.com/Jtovar27/demo-mayte"><img src="./assets/projects/taxes-insurance.svg" width="49%" alt="Taxes &amp; Insurance Group. A bilingual chat assistant answers questions about tax and insurance services in English and Spanish. The Next.js route builds a prompt from editable site content and streams replies from Claude." /></a>
+  <a href="https://github.com/Jtovar27/amourafloralsfl"><img src="./assets/projects/amoura-florals.svg" width="49%" alt="Amoura Florals. A flower shop in Orlando can manage its catalog and take online orders through Stripe Checkout. The webhook checks for duplicate payment events before updating the order in Supabase." /></a>
+  <a href="https://github.com/Jtovar27/demo-me_latino_producciones"><img src="./assets/projects/me-producciones.svg" width="49%" alt="ME Producciones. Organizers can update events, speakers and sponsors on a bilingual website. Playwright tests cover the admin workflow and check the public pages." /></a>
+  <a href="https://github.com/Jtovar27/lumii-learning"><img src="./assets/projects/lumii-learning.svg" width="49%" alt="Lumii Learning. Families can ask about in-home tutoring through a bilingual inquiry form. Tests cover missing fields, successful submissions and network errors." /></a>
 </p>
 
-<br />
+**Explore the code** · [Bilingual chat API](https://github.com/Jtovar27/demo-mayte/blob/main/src/app/api/chat/route.ts) · [Stripe webhook](https://github.com/Jtovar27/amourafloralsfl/blob/main/api/webhook.js) · [Admin workflow tests](https://github.com/Jtovar27/demo-me_latino_producciones/blob/main/__tests__/admin-flow.mjs) · [Form validation tests](https://github.com/Jtovar27/lumii-learning/blob/main/src/test/inquiryForm.test.tsx)
 
-<img src="./assets/sections/content.svg" width="100%" alt="05. Content" />
+<img src="./assets/sections/focus.svg" width="100%" alt="03. LEARNING PLAN" />
 
-<img src="./assets/content.svg" width="100%" alt="RuutDev. Learn tech with direction. Build real things. Bilingual tech content in Spanish and English." />
+<img src="./assets/focus.svg" width="100%" alt="B.S. in Computer Science at SNHU, expected 2027. Harvard CS50x in progress. Planned study in simulation, applied machine learning and computer vision." />
+
+### Independent projects I’m planning
+
+**FlowTwin · Transit simulation**  
+I’ll start with one bus on a route at a fictional resort, then add a second route and simulate passenger arrivals using synthetic data. I want to compare a fixed schedule with a rule that sends the next bus to the longest queue. I’ll measure passenger wait times and vehicle utilization before testing whether a demand forecast helps.
+
+**WonderCue · Accessible interaction**  
+How can a virtual character recognize a slow wave without reacting to someone walking past? I plan to compare simple gesture rules with a classifier, measure false activations and response time, and offer a keyboard alternative.
+
+<img src="./assets/sections/toolkit.svg" width="100%" alt="04. TOOLKIT" />
+
+<img src="./assets/toolkit.svg" width="100%" alt="Programming languages include Python, C, Java, JavaScript and TypeScript. Web development and tools include React, Next.js, Node.js, PostgreSQL, Supabase, Git and Vite." />
+
+<img src="./assets/sections/content.svg" width="100%" alt="05. RUUTDEV" />
+
+<img src="./assets/content.svg" width="100%" alt="RuutDev. Documenting the path to Imagineering. I founded RuutDev to share what I learn in English and Spanish. I plan to record my first simulations, explain where they break down and show how I test each change." />
 
 <p align="center">
   <a href="https://www.youtube.com/@Ruutdev"><img src="./assets/buttons/youtube.svg" height="42" alt="YouTube" /></a>
   <a href="https://www.instagram.com/ruutdev/"><img src="./assets/buttons/instagram.svg" height="42" alt="Instagram" /></a>
   <a href="https://x.com/jtovar27"><img src="./assets/buttons/x.svg" height="42" alt="X" /></a>
 </p>
-
-<br />
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="RuutDev. Learn tech with direction. Build real things." />
