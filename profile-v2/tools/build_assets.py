@@ -4,7 +4,7 @@
 Run from the repository root:
 
     pip install fonttools==4.67.0 brotli==1.2.1 uharfbuzz==0.57.0
-    python tools/build_assets.py
+    python profile-v2/tools/build_assets.py
 
 Everything it draws comes from tools/profile.json. All text is turned into vector
 outlines, so the images look the same on every device and never depend on an
@@ -541,7 +541,7 @@ def build_toolkit():
 # ---------------------------------------------------------------- project cards
 def build_project(p):
     W, H, PX = 600, 352, 34
-    d = Doc(W, H, f"{p['name']}. {p['desc']} Stack: {', '.join(p['stack'])}. Security: {p['security']}")
+    d = Doc(W, H, f"{p['name']}. {p['desc']} Stack: {', '.join(p['stack'])}. Implementation: {p['detail']}")
     d.css.append(BASE_CSS)
     card(d, W, H, glow_op=0.16)
     t, kw = d.text(F["m700"], p["kind"], 13, PX, 52, LIME, 2.0, attrs=f' class="fade"{delay(0.1)}')
@@ -567,9 +567,9 @@ def build_project(p):
         x += w + 8
     d.add(f'<g class="rise"{delay(0.45)}>{"".join(chips)}</g>')
     d.add(f'<rect x="{PX}" y="270" width="{W - 2 * PX}" height="1" fill="{EDGE}"/>')
-    sec = [icon("lucide:shield-check", PX, 284, 20, LIME, 2.1)]
+    sec = [icon("lucide:code-xml", PX, 284, 20, LIME, 2.1)]
     sy = 300
-    for line in wrap(F["i500"], p["security"], 15, W - 2 * PX - 30)[:2]:
+    for line in wrap(F["i500"], p["detail"], 15, W - 2 * PX - 30)[:2]:
         t, _ = d.text(F["i500"], line, 15, PX + 30, sy, "#D9DCF0")
         sec.append(t)
         sy += 22
